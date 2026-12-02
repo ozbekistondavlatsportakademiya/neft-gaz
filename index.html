@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>“НЕФТГАЗ КОМПЛЕКС ХИЗМАТ” МЧЖ</title>
+<style>
+:root{--bg:#f3f8ff;--c:#0a84ff;--g:#ff7a00;--p:#7c3aed;--k:#00c389;--t:#0b2255;--m:#3f5a8c;--gl:rgba(255,255,255,.72);--br:rgba(10,132,255,.25)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{font-family:"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 90% -5%,rgba(255,122,0,.28),transparent),radial-gradient(900px 600px at 0% 30%,rgba(10,132,255,.28),transparent),radial-gradient(800px 500px at 60% 80%,rgba(0,195,137,.2),transparent),radial-gradient(700px 500px at 10% 100%,rgba(124,58,237,.18),transparent),var(--bg);color:var(--t);line-height:1.65;overflow-x:hidden}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--br)}
+.nb{max-width:1400px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 24px;gap:16px}
+.logo{font-weight:800;color:#0057ff;letter-spacing:.5px;white-space:nowrap;font-size:15px}
+.nl{display:flex;gap:4px;flex-wrap:wrap}
+.nl a{color:var(--m);text-decoration:none;font-size:13.5px;padding:8px 12px;border-radius:999px;transition:.25s}
+.nl a:hover,.nl a.on{color:#fff;background:linear-gradient(90deg,var(--c),var(--g))}
+#bg{display:none;background:none;border:1px solid var(--br);color:var(--t);font-size:22px;border-radius:10px;padding:2px 12px;cursor:pointer}
+@media(max-width:1100px){#bg{display:block}.nl{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#fff;padding:12px 24px;border-bottom:1px solid var(--br)}.nl.open{display:flex}}
+section{max-width:1400px;margin:auto;padding:90px 24px 30px}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center}
+.eb{display:inline-block;color:#0057ff;font-weight:700;letter-spacing:1.5px;font-size:13px;border:1px solid var(--br);padding:6px 14px;border-radius:999px;background:var(--gl);width:fit-content;margin-bottom:18px}
+h1{font-size:clamp(34px,6vw,76px);line-height:1.08;background:linear-gradient(100deg,#0057ff,#00a6ff 40%,#ff7a00);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:22px}
+h2{font-size:clamp(26px,3.6vw,44px);margin-bottom:8px}
+h2 span{background:linear-gradient(90deg,var(--c),var(--g));-webkit-background-clip:text;background-clip:text;color:transparent}
+h3{font-size:19px;color:#e85d00;margin-bottom:10px}
+.tag{color:#e85d00;font-weight:700;font-size:13px;letter-spacing:1.2px;margin:42px 0 6px;display:block}
+.lead{font-size:clamp(17px,1.6vw,22px);color:var(--m);max-width:900px;margin-bottom:18px}
+.sec-h{margin-bottom:26px;padding-bottom:14px;border-bottom:1px solid var(--br)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin:18px 0}
+.card{position:relative;background:var(--gl);border:1px solid var(--br);border-radius:18px;padding:22px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .3s,box-shadow .3s,border-color .3s;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--x,50%) var(--y,0%),rgba(10,132,255,.20),transparent 60%);opacity:0;transition:.3s;pointer-events:none}
+.card{box-shadow:0 6px 22px rgba(10,60,160,.10)}.card:hover{transform:translateY(-6px);border-color:var(--c);box-shadow:0 16px 40px rgba(10,132,255,.30),0 0 0 2px rgba(255,122,0,.35)}
+.card:hover::before{opacity:1}
+.gold{border-color:rgba(255,122,0,.55);background:linear-gradient(135deg,rgba(255,200,60,.35),rgba(255,255,255,.8))}
+.num{display:inline-grid;place-items:center;min-width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#0a84ff,#7c3aed);color:#fff;font-weight:800;margin-bottom:12px;padding:0 8px}
+ul.l{list-style:none}
+ul.l li{position:relative;padding:7px 0 7px 26px}
+ul.l li::before{content:"";position:absolute;left:0;top:16px;width:10px;height:10px;border-radius:3px;background:linear-gradient(135deg,var(--c),var(--g));transform:rotate(45deg)}
+p{margin:8px 0}
+.note{border-left:3px solid var(--g);padding:12px 18px;background:var(--gl);border-radius:0 14px 14px 0;margin:18px 0}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.tabs button{cursor:pointer;font:inherit;font-weight:600;color:var(--t);background:var(--gl);border:1px solid var(--br);border-radius:999px;padding:10px 20px;transition:.25s;text-align:left}
+.tabs button:hover{border-color:var(--c);box-shadow:0 0 18px rgba(10,132,255,.4)}
+.tabs button.on{background:linear-gradient(90deg,#0a84ff,#7c3aed);color:#fff;border-color:transparent}
+.pane{display:none;animation:f .5s}.pane.on{display:block}
+@keyframes f{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.org{display:flex;flex-direction:column;align-items:center;gap:0;margin:20px 0}
+.dir{background:linear-gradient(135deg,#0a84ff,#7c3aed);border:1px solid var(--c);border-radius:16px;padding:14px 40px;font-weight:800;color:#fff;box-shadow:0 8px 30px rgba(10,132,255,.4);text-align:center}
+.vl{width:2px;height:26px;background:linear-gradient(var(--c),var(--g))}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:14px 0}
+.st{background:var(--gl);border:1px solid var(--br);border-radius:12px;padding:10px 14px;font-size:14.5px;flex:0 1 auto;transition:.25s}
+.st:hover{border-color:var(--c);box-shadow:0 0 16px rgba(10,132,255,.4);transform:translateY(-3px)}
+.ar{align-self:center;color:var(--g);font-weight:800}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.dec{counter-reset:d}
+.dec li{box-shadow:0 4px 14px rgba(10,60,160,.08);counter-increment:d;position:relative;padding:14px 16px 14px 62px;margin:10px 0;background:var(--gl);border:1px solid var(--br);border-radius:14px;list-style:none;font-weight:600;transition:.25s}
+.dec li:hover{border-color:var(--g);transform:translateX(6px)}
+.dec li::before{content:counter(d);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#ff7a00,#ff2d6f);color:#fff}
+.fin{text-align:center;padding:50px 24px;margin-top:20px}
+.fin q{display:block;font-size:clamp(22px,3vw,38px);font-weight:800;margin-bottom:18px;quotes:none;color:#0057ff}
+footer{text-align:center;color:var(--m);padding:40px 24px;border-top:1px solid var(--br);margin-top:60px;font-size:14px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+
+/* ===== NEO + 3D ICONS ===== */
+:root{--bg:#e4edff;--sd:rgba(40,90,190,.28);--sl:rgba(255,255,255,.95)}
+.card,.st,.dec li,.note,.tabs button{border:none;background:linear-gradient(145deg,#f4f8ff,#dbe7ff);box-shadow:9px 9px 20px var(--sd),-9px -9px 20px var(--sl);transform-style:preserve-3d}
+.gold{background:linear-gradient(145deg,#fff3d6,#ffd9a8)!important;box-shadow:9px 9px 20px rgba(255,122,0,.3),-9px -9px 20px var(--sl)!important}
+.note{border-left:5px solid var(--g);border-radius:0 18px 18px 0}
+.card:hover{transform:perspective(900px) translateY(-8px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));box-shadow:14px 18px 34px rgba(10,100,255,.38),-8px -8px 20px var(--sl),0 0 0 2px rgba(255,122,0,.4)}
+.tabs button.on{box-shadow:inset 4px 4px 10px rgba(0,0,0,.3),inset -3px -3px 8px rgba(255,255,255,.3),0 6px 16px rgba(124,58,237,.45)}
+.ic{--a:#0a84ff;--b:#7c3aed;--d:#3b1d9e;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:30px;margin-bottom:14px;position:relative;background:linear-gradient(145deg,var(--a),var(--b));box-shadow:inset 0 4px 6px rgba(255,255,255,.7),inset 0 -6px 10px rgba(0,0,0,.28),0 7px 0 var(--d),0 16px 22px rgba(0,0,0,.28);transform:translateZ(30px) rotateX(8deg) rotateY(-8deg);transition:transform .35s}
+.ic i{font-style:normal;filter:drop-shadow(0 4px 3px rgba(0,0,0,.4));transform:translateZ(14px)}
+.ic::after{content:"";position:absolute;top:5px;left:8px;width:55%;height:30%;border-radius:50%;background:rgba(255,255,255,.45);filter:blur(2px)}
+.card:hover .ic{transform:translateZ(46px) rotateX(0) rotateY(0) scale(1.12) translateY(-4px)}
+.ic.c1{--a:#ff9a00;--b:#ff2d6f;--d:#a3123f}.ic.c2{--a:#00d9a5;--b:#0a84ff;--d:#06508f}.ic.c3{--a:#ffd000;--b:#ff7a00;--d:#a34d00}.ic.c4{--a:#b06bff;--b:#ff4fd8;--d:#6a1fa8}.ic.c5{--a:#38e1ff;--b:#2f6bff;--d:#1a3a9e}
+h3 .ic{display:inline-grid;width:42px;height:42px;font-size:22px;margin:0 12px 0 0;vertical-align:middle;border-radius:13px;box-shadow:inset 0 3px 4px rgba(255,255,255,.7),inset 0 -4px 7px rgba(0,0,0,.28),0 5px 0 var(--d),0 10px 14px rgba(0,0,0,.25)}
+.card .num{position:absolute;top:14px;right:14px;min-width:32px;height:32px;margin:0;font-size:13px;background:linear-gradient(145deg,#f4f8ff,#cfdfff);color:#0a4fd0;box-shadow:inset 2px 2px 5px rgba(40,90,190,.3),inset -2px -2px 5px #fff}
+.dir{box-shadow:0 8px 0 #3b1d9e,0 18px 30px rgba(60,30,160,.45)}
+
+/* ===== OIL & GAS ANIMATIONS ===== */
+body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 20% 25%,rgba(0,217,165,.30),transparent 28%),radial-gradient(circle at 80% 20%,rgba(255,179,0,.34),transparent 30%),radial-gradient(circle at 70% 80%,rgba(255,77,109,.24),transparent 30%),radial-gradient(circle at 25% 85%,rgba(124,58,237,.26),transparent 30%),radial-gradient(circle at 50% 50%,rgba(10,132,255,.22),transparent 40%);animation:drift 24s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(-3%,-2%) rotate(0) scale(1)}to{transform:translate(3%,3%) rotate(8deg) scale(1.12)}}
+#cv{position:fixed;inset:0;z-index:0;pointer-events:none}
+section,.pipe,footer{position:relative;z-index:1}
+#gauge{position:fixed;top:0;left:0;width:100%;height:5px;z-index:90;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#0a84ff,#00d9a5,#ffb300,#ff4d6d,#7c3aed,#0a84ff);background-size:400px 100%;animation:slide 3s linear infinite;box-shadow:0 0 14px #ffb300}
+@keyframes slide{to{background-position:400px 0}}
+@keyframes shine{to{background-position:100% 0}}
+h1{background:linear-gradient(100deg,#0057ff,#00a6ff,#00d9a5,#ffb300,#ff4d6d,#7c3aed);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;animation:shine 8s ease-in-out infinite alternate}
+h2 span{background:linear-gradient(90deg,#0a84ff,#00d9a5,#ffb300,#ff4d6d);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;animation:shine 6s ease-in-out infinite alternate}
+.sec-h{border-bottom:4px solid transparent;border-image:linear-gradient(90deg,#0a84ff,#00d9a5,#ffb300,#ff4d6d,#7c3aed) 1}
+.card::after{content:"";position:absolute;left:0;top:0;width:100%;height:5px;background:linear-gradient(90deg,#0a84ff,#00d9a5,#ffb300,#ff4d6d,#7c3aed,#0a84ff);background-size:400px 100%;animation:slide 4s linear infinite}
+.rv{transform:perspective(800px) translateY(44px) rotateX(14deg) scale(.95)}
+.ic i{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateZ(14px) translateY(0) rotate(0)}50%{transform:translateZ(14px) translateY(-5px) rotate(7deg)}}
+.pipe{max-width:1352px;height:18px;margin:36px auto 0;border-radius:10px;overflow:hidden;background:linear-gradient(#fff,#b9cdf5 45%,#7f9fe0);box-shadow:0 6px 0 #5a78c8,0 14px 22px rgba(30,70,170,.35)}
+.pipe::after{content:"";position:absolute;inset:5px 10px;border-radius:8px;background:linear-gradient(90deg,transparent,#ffb300,#ff4d6d,#ffb300,transparent) 0 0/90px 100% repeat-x;animation:flowp 1.4s linear infinite}
+@keyframes flowp{to{background-position:90px 0}}
+.flow .st{animation:glowst 4.2s ease-in-out infinite}
+.flow .st:nth-child(3){animation-delay:.6s}.flow .st:nth-child(5){animation-delay:1.2s}.flow .st:nth-child(7){animation-delay:1.8s}.flow .st:nth-child(9){animation-delay:2.4s}.flow .st:nth-child(11){animation-delay:3s}.flow .st:nth-child(13){animation-delay:3.6s}
+@keyframes glowst{0%,22%,100%{box-shadow:9px 9px 20px var(--sd),-9px -9px 20px var(--sl)}10%{box-shadow:0 0 0 3px #ffb300,0 0 28px #ff7a00;transform:translateY(-4px)}}
+.ar{animation:nudge 1s ease-in-out infinite;font-size:22px}
+@keyframes nudge{50%{transform:translateX(7px)}}
+.scene{position:absolute;top:34px;right:6px;width:min(41vw,580px);z-index:1;pointer-events:none;filter:drop-shadow(0 22px 28px rgba(10,60,160,.32));animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px)}}
+.hero>*:not(.scene){position:relative;z-index:2}
+@media(min-width:1000px){.hero h1{max-width:56%}.hero .lead{max-width:min(900px,56%)}}
+@media(max-width:999px){.scene{position:relative;order:-1;width:100%;max-width:480px;margin:0 auto 10px;top:0;right:0}}
+.scene .spin{animation:spin 5s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.scene .beam{transform-origin:330px 198px;animation:beam 3.4s ease-in-out infinite}
+@keyframes beam{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+.scene .rod{animation:rod 3.4s ease-in-out infinite}
+@keyframes rod{0%,100%{transform:translateY(14px)}50%{transform:translateY(-14px)}}
+.scene .blk{animation:blk 5s ease-in-out infinite alternate}
+@keyframes blk{to{transform:translateY(120px)}}
+.scene .drip{animation:drip 1.7s ease-in infinite}
+@keyframes drip{0%{transform:translateY(0);opacity:1}100%{transform:translateY(38px);opacity:0}}
+.scene .flame{transform-box:fill-box;transform-origin:50% 100%;animation:flame .5s ease-in-out infinite alternate}
+@keyframes flame{from{transform:scale(1,1) skewX(-3deg)}to{transform:scale(.88,1.18) skewX(4deg)}}
+.scene .fl{stroke-dasharray:14 18;animation:dash .8s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-32}}
+.scene .sun{animation:sun 4s ease-in-out infinite;transform-origin:300px 150px}
+@keyframes sun{50%{transform:scale(1.12);opacity:.3}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas><div id="gauge"></div>
+<nav><div class="nb"><div class="logo">НЕФТГАЗ КОМПЛЕКС ХИЗМАТ</div><button id="bg" aria-label="menu">☰</button>
+<div class="nl" id="nl">
+<a href="#maqsad">Loyiha maqsadi</a><a href="#muammo">Muammo va taklif</a><a href="#xizmat">Xizmatlar katalogi</a><a href="#tuzilma">Tashkiliy tuzilma</a><a href="#mexanizm">Yangi mexanizm va Raqamli boshqaruv</a><a href="#pilot">Pilot loyiha va KPI</a><a href="#bosqich">Bosqichlar va Qaror</a>
+</div></div></nav>
+
+<section id="maqsad" class="hero">
+<span class="eb">“НЕФТГАЗ БИНО ИНШООТ” МЧЖНИ ТРАНСФОРМАЦИЯ ҚИЛИШ</span>
+<h1>“НЕФТГАЗ КОМПЛЕКС ХИЗМАТ” МЧЖ</h1>
+<p class="lead rv">Мавжуд жамиятни замонавий комплекс хизмат кўрсатиш ва аутсорсинг компаниясига трансформация қилиш.</p>
+<span class="tag">1-СЛАЙД. ЛОЙИҲА НОМИ</span>
+<h3>Асосий мақсад:</h3>
+<div class="grid">
+<div class="card rv"><span class="num">1</span><p>харажатларни камайтириш;</p></div>
+<div class="card rv"><span class="num">2</span><p>хизматлар сифатини ошириш;</p></div>
+<div class="card rv"><span class="num">3</span><p>мавжуд ресурслардан самарали фойдаланиш;</p></div>
+<div class="card rv"><span class="num">4</span><p>ташқи бозорга чиқиш.</p></div>
+</div>
+<span class="tag">4-СЛАЙД</span>
+<h2 class="rv"><span>ЯНГИ НОМ ВА КОМПАНИЯНИНГ МАҚОМИ</span></h2>
+<div class="two">
+<div class="card gold rv"><h3>Таклиф этилаётган ном: “НЕФТГАЗ КОМПЛЕКС ХИЗМАТ” МЧЖ.</h3></div>
+<div class="card rv"><h3>Янги компаниянинг вазифаси:</h3><p>“Ўзбекнефтгаз” АЖ ва шартномавий асосда бошқа ташкилотларга комплекс эксплуатация, техник, маъмурий-хўжалик, санитария, ободонлаштириш ва бошқа хизматларни кўрсатиш.</p></div>
+</div>
+<div class="note rv">Мавжуд юридик шахс, унинг мол-мулки, тажрибаси ва меҳнат ресурслари сақланади.</div>
+</section>
+
+<section id="muammo">
+<div class="sec-h rv"><span class="tag" style="margin-top:0">2-СЛАЙД</span><h2><span>НЕГА ТРАНСФОРМАЦИЯ ЗАРУР?</span></h2></div>
+<p class="lead rv">Жамият 20 йилдан ортиқ тажрибага эга.</p>
+<p class="rv"><b>Бироқ амалда:</b></p>
+<div class="grid">
+<div class="card rv"><span class="num">1</span><p>айрим техник ишлар ташқи МЧЖлар орқали бажарилмоқда;</p></div>
+<div class="card rv"><span class="num">2</span><p>таъмирлаш ва эксплуатация ишлари бир нечта ижрочи ўртасида тақсимланган;</p></div>
+<div class="card rv"><span class="num">3</span><p>буюртмаларни мувофиқлаштиришда қўшимча вақт сарфланмоқда;</p></div>
+<div class="card rv"><span class="num">4</span><p>мавжуд мутахассислар салоҳиятидан тўлиқ фойдаланиш имконияти мавжуд эмас;</p></div>
+<div class="card rv"><span class="num">5</span><p>хизматлар ягона рақамли бошқарув тизими билан тўлиқ қамраб олинмаган.</p></div>
+</div>
+<div class="note rv"><b>Муаммо:</b> мавжуд имкониятлар билан бажариш мумкин бўлган айрим хизматлар ҳам ташқи ижрочиларга боғлиқ бўлиб қолмоқда.</div>
+<span class="tag">3-СЛАЙД</span>
+<h2 class="rv"><span>БИЗНИНГ ТАКЛИФИМИЗ</span></h2>
+<p class="lead rv">Мавжуд корхонани сақлаган ҳолда унинг фаолиятини тубдан такомиллаштириш.</p>
+<div class="grid">
+<div class="card rv"><span class="num">1</span><p>Янги ном.</p></div>
+<div class="card rv"><span class="num">2</span><p>Янги ташкилий тузилма.</p></div>
+<div class="card rv"><span class="num">3</span><p>Янги хизматлар каталоги.</p></div>
+<div class="card rv"><span class="num">4</span><p>Янги техник ва моддий таъминот механизми.</p></div>
+<div class="card rv"><span class="num">5</span><p>Ягона диспетчерлик тизими.</p></div>
+<div class="card rv"><span class="num">6</span><p>Ташқи буюртмачилар билан ишлаш.</p></div>
+<div class="card gold rv"><span class="num">7</span><p>“Ўзбекнефтгаз” АЖнинг Тошкент вилоятидаги маъмурий биноларига хизмат кўрсатиш учун пилот лойиҳа.</p></div>
+</div>
+</section>
+
+<section id="xizmat">
+<div class="sec-h rv"><span class="tag" style="margin-top:0">5-СЛАЙД</span><h2><span>ЯНГИ ХИЗМАТЛАР КАТАЛОГИ</span></h2></div>
+<div class="grid">
+<div class="card rv"><span class="num">1</span><p>Бино ва иншоотларни комплекс эксплуатация қилиш.</p></div>
+<div class="card rv"><span class="num">2</span><p>Электр ва сантехника хизматлари.</p></div>
+<div class="card rv"><span class="num">3</span><p>Кондиционер, иситиш ва вентиляция тизимлари.</p></div>
+<div class="card rv"><span class="num">4</span><p>Қурилиш ва жорий таъмирлаш.</p></div>
+<div class="card rv"><span class="num">5</span><p>Маиший техникаларга хизмат кўрсатиш.</p></div>
+<div class="card rv"><span class="num">6</span><p>Тозалик ва санитария хизматлари.</p></div>
+<div class="card rv"><span class="num">7</span><p>Кўкаламзорлаштириш ва ободонлаштириш.</p></div>
+<div class="card rv"><span class="num">8</span><p>Транспорт ва логистика.</p></div>
+<div class="card rv"><span class="num">9</span><p>Кофе-брейк ва тадбирларга хизмат кўрсатиш.</p></div>
+<div class="card rv"><span class="num">10</span><p>Буюртмага асосан бошқа хизмат тўрларини ташкиллаштириш.</p></div>
+<div class="card gold rv"><span class="num">11</span><p>Ташқи ташкилотларга комплекс хизматлар.</p></div>
+</div>
+</section>
+
+<section id="tuzilma">
+<div class="sec-h rv"><span class="tag" style="margin-top:0">6-СЛАЙД</span><h2><span>ЯНГИ ТАШКИЛИЙ ТУЗИЛМА</span></h2></div>
+<p class="lead rv">Директор бошчилигида учта асосий функционал йўналиш:</p>
+<div class="org rv"><div class="dir">Директор</div><div class="vl"></div></div>
+<div class="tabs" data-t="org">
+<button class="on" data-p="o1">1. Эксплуатация ва техник хизматлар</button>
+<button data-p="o2">2. Хўжалик ва умумий хизматлар</button>
+<button data-p="o3">3. Иқтисодиёт ва рақамли трансформация</button>
+</div>
+<div class="pane on card" id="o1"><h3>1. Эксплуатация ва техник хизматлар</h3><ul class="l"><li>Бош муҳандис.</li><li>Ягона диспетчерлик.</li><li>Муҳандислик тизимлари.</li><li>Қурилиш ва жорий таъмирлаш.</li><li>Авариявий-тиклаш хизмати.</li></ul></div>
+<div class="pane card" id="o2"><h3>2. Хўжалик ва умумий хизматлар</h3><ul class="l"><li>Тозалик ва санитария.</li><li>Ободонлаштириш.</li><li>Транспорт ва логистика.</li><li>Моддий-техник таъминот.</li></ul></div>
+<div class="pane card" id="o3"><h3>3. Иқтисодиёт ва рақамли трансформация</h3><ul class="l"><li>Молия ва иқтисод.</li><li>Харидлар.</li><li>IT ва рақамлаштириш.</li><li>Маркетинг.</li><li>Кадрлар.</li></ul></div>
+<div class="note rv">Юридик, комплаенс ва меҳнат муҳофазаси хизматлари алоҳида назорат функциялари сифатида ташкил этилади.</div>
+<span class="tag">7-СЛАЙД</span>
+<h2 class="rv"><span>ШТАТЛАРНИ ОПТИМАЛЛАШТИРИШ</span></h2>
+<div class="card gold rv" style="margin:16px 0"><h3>Асосий тамойил:</h3><p><b>Штат сони эмас, ҳар бир ходимнинг натижадорлиги асосий мезон бўлиши кераклиги.</b></p></div>
+<div class="grid">
+<div class="card rv"><span class="num">1</span><p>Мавжуд 20 йиллик тажрибадан фойдаланиш.</p></div>
+<div class="card rv"><span class="num">2</span><p>Ходимларни қайта тайёрлаш.</p></div>
+<div class="card rv"><span class="num">3</span><p>Техник мутахассисларнинг ролини кучайтириш.</p></div>
+<div class="card rv"><span class="num">4</span><p>Такрорланувчи маъмурий вазифаларни бирлаштириш.</p></div>
+<div class="card rv"><span class="num">5</span><p>Янги хизматлар учун зарур лавозимларни киритиш.</p></div>
+<div class="card rv"><span class="num">6</span><p>Ҳар бир ходимнинг иш натижасини баҳолаш.</p></div>
+</div>
+<div class="note rv">Якуний штатлар сони иқтисодий ҳисоб-китобдан кейин тасдиқланади.</div>
+</section>
+
+<section id="mexanizm">
+<div class="sec-h rv"><span class="tag" style="margin-top:0">8-СЛАЙД</span><h2><span>ТЕХНИК ВА МОДДИЙ ТАЪМИНОТНИНГ ЯНГИ МЕХАНИЗМИ</span></h2></div>
+<div class="tabs" data-t="mx">
+<button class="on" data-p="m1">Бугунги ҳолат</button>
+<button data-p="m2">Таклиф этилаётган модель</button>
+</div>
+<div class="pane on card" id="m1"><h3>Бугунги ҳолат:</h3><div class="flow"><div class="st">Буюртма</div><span class="ar">→</span><div class="st">Материал хариди (асосан тозалаш ишлари учун керакли товарлар)</div><span class="ar">→</span><div class="st">Ташқи ташкилот билан шартнома</div><span class="ar">→</span><div class="st">Ишни бажариш</div><span class="ar">→</span><div class="st">Қабул қилиш</div></div></div>
+<div class="pane card gold" id="m2"><h3>Таклиф этилаётган модель:</h3><div class="flow"><div class="st">Буюртма</div><span class="ar">→</span><div class="st">Диспетчерлик</div><span class="ar">→</span><div class="st">Техник баҳолаш</div><span class="ar">→</span><div class="st">Материал билан таъминлаш</div><span class="ar">→</span><div class="st">Хизматларни <b>(алоҳида лицензия талаб этиладиган хизматлар бундан мустасно )</b> ўз мутахассислари орқали бажариш</div><span class="ar">→</span><div class="st">Сифат назорати</div><span class="ar">→</span><div class="st">Қабул қилиш</div></div></div>
+<h3 style="margin-top:26px">Натижа:</h3>
+<div class="grid">
+<div class="card rv"><span class="num">1</span><p>тезкорлик;</p></div>
+<div class="card rv"><span class="num">2</span><p>ягона масъулият;</p></div>
+<div class="card rv"><span class="num">3</span><p>харажатларни назорат қилиш;</p></div>
+<div class="card rv"><span class="num">4</span><p>маблағлардан самарали ҳамда оқилона фойдаланиш;</p></div>
+<div class="card rv"><span class="num">5</span><p>ташқи ижрочиларга боғлиқликни камайтириш.</p></div>
+</div>
+<div class="note rv">Материалларни харид қилиш ва бериш механизми қонунчилик ҳамда шартномаларга мувофиқ амалга оширилади.</div>
+<span class="tag">9-СЛАЙД</span>
+<h2 class="rv"><span>РАҚАМЛИ БОШҚАРУВ</span></h2>
+<h3 style="margin-top:12px">Ягона диспетчерлик тизими</h3>
+<p class="lead rv">Ҳар бир мурожаат электрон рўйхатга олинади.</p>
+<div class="grid">
+<div class="card rv"><span class="num">1</span><p>Буюртма рақами.</p></div>
+<div class="card rv"><span class="num">2</span><p>Объект номи.</p></div>
+<div class="card rv"><span class="num">3</span><p>Носозлик ёки иш тури.</p></div>
+<div class="card rv"><span class="num">4</span><p>Масъул ходим.</p></div>
+<div class="card rv"><span class="num">5</span><p>Бажариш муддати.</p></div>
+<div class="card rv"><span class="num">6</span><p>Зарур материаллар.</p></div>
+<div class="card rv"><span class="num">7</span><p>Бажарилган ишлар далолатномаси.</p></div>
+<div class="card rv"><span class="num">8</span><p>Буюртмачи баҳоси.</p></div>
+</div>
+<div class="note rv">Бу тизим орқали раҳбарият ҳар бир буюртманинг ижросини назорат қилиш имконияти пайдо булади.</div>
+</section>
+
+<section id="pilot">
+<div class="sec-h rv"><span class="tag" style="margin-top:0">10-СЛАЙД</span><h2><span>“ЎЗБЕКНЕФТГАЗ” АЖНИНГ ТОШКЕНТ ВИЛОЯТИДАГИ МАЪМУРИЙ БИНОЛАРИГА ХИЗМАТ КЎРСАТИШ УЧУН ПИЛОТ ЛОЙИҲА</span></h2></div>
+<div class="card gold rv" style="margin-bottom:18px"><p><b>Мақсад —</b> янги моделни амалиётда синаш.</p></div>
+<div class="grid">
+<div class="card rv"><span class="num">1</span><p>Танланган объектларни белгилаш.</p></div>
+<div class="card rv"><span class="num">2</span><p>Хизмат кўрсатиш ҳажмини аниқлаш.</p></div>
+<div class="card rv"><span class="num">3</span><p>Меҳнат унумдорлигини ошириш.</p></div>
+<div class="card rv"><span class="num">4</span><p>Хизмат кўрсатиш харажатлари самарадорлиги.</p></div>
+<div class="card rv"><span class="num">5</span><p>Мобил техник гуруҳларни шакллантириш.</p></div>
+<div class="card rv"><span class="num">6</span><p>Материаллар таъминотини ташкил этиш.</p></div>
+<div class="card rv"><span class="num">7</span><p>Электрон диспетчерлик тизимини жорий этиш.</p></div>
+<div class="card rv"><span class="num">8</span><p>Иқтисодий самарадорлик индикаторлари.</p></div>
+<div class="card rv"><span class="num">9</span><p>Операцион харажатларни оптималлаштириш.</p></div>
+<div class="card gold rv"><span class="num">10</span><p>Дастлабки пилот натижалари асосида хизматларни бошқа ҳудудларга кенгайтириш.</p></div>
+</div>
+
+<span class="tag">11-СЛАЙД</span>
+<h2 class="rv"><span>ТАШҚИ БОЗОРГА ЧИҚИШ</span></h2>
+<div class="two" style="margin-top:16px">
+<div class="card rv"><p>Жамият фаолиятини фақат “Ўзбекнефтгаз” АЖ тизимидаги объектларга хизмат кўрсатиш билан чеклаб қолмасдан, хизматлар кўламини босқичма-босқич кенгайтириш, республикадаги бошқа саноат корхоналари, давлат ва хусусий сектор ташкилотларига ҳам комплекс хизматлар кўрсатишни йўлга қўйиш.</p></div>
+<div class="card rv"><p>Бунда ташқи буюртмачилар бозорида ўз ўрнини эгаллаш, янги шартномалар портфелини шакллантириш, хизматлар экспорти имкониятларини ўрганиш ҳамда Жамиятнинг қўшимча даромад манбаларини яратиш устувор вазифалардан бири этиб белгиланади.</p></div>
+</div>
+<div class="tabs" data-t="mk">
+<button class="on" data-p="k1">Потенциал буюртмачилар</button>
+<button data-p="k2">Янги даромад манбалари</button>
+<button data-p="k3">Кутилаётган натижа</button>
+</div>
+<div class="pane on card" id="k1"><h3>Потенциал буюртмачилар:</h3><ul class="l"><li>давлат ташкилотлари;</li><li>йирик корхоналар;</li><li>маъмурий бинолар;</li><li>хусусий компаниялар;</li><li>ишлаб чиқариш объектлари.</li></ul></div>
+<div class="pane card" id="k2"><h3>Янги даромад манбалари:</h3><ul class="l"><li>техник хизматлар;</li><li>комплекс эксплуатация;</li><li>тозалик ва хўжалик хизматлари;</li><li>кўкаламзорлаштириш;</li><li>тадбирларга хизмат кўрсатиш ва ҳоказолар.</li></ul></div>
+<div class="pane card gold" id="k3"><h3>Кутилаётган натижа:</h3><p>Жамиятнинг молиявий барқарорлигини мустаҳкамлаш, мавжуд моддий-техник базани купайтириш ва меҳнат ресурсларидан самарали фойдаланиш, хизматлар ҳажмини оширилиши натижасида “Ўзбекнефтгаз” АЖ ғамда жамиятнинг қўшимча иқтисодий қиймат ва имкониятлар яратилишига эришилади.</p></div>
+<div class="note rv">Бунда барча шартномалар тегишли ҳуқуқий ва харид талаблари асосида амалга оширилади.</div>
+
+<span class="tag">12-СЛАЙД</span>
+<h2 class="rv"><span>ИҚТИСОДИЙ САМАРАДОРЛИК</span></h2>
+<h3 style="margin-top:12px">Кутилаётган иқтисодий натижалар:</h3>
+<div class="grid">
+<div class="card rv"><span class="num">1</span><p><b>Жамиятни фақат ички эҳтиёжларга хизмат қилувчи ташкилот эмас, балки ташқи бозорда ҳам даромад келтирадиган, ўз салоҳияти ва рақобатбардошлигига эга компания сифатида ривожлантириш.</b></p></div>
+<div class="card rv"><span class="num">2</span><p><b>Ташқи ижрочилар жалб қилиш харажатларини мақбуллаштириш.</b></p></div>
+<div class="card rv"><span class="num">3</span><p><b>Ўз мутахассислари ва мавжуд техник ресурслардан самарали фойдаланиш.</b></p></div>
+<div class="card rv"><span class="num">4</span><p><b>Материаллар ва эҳтиёт қисмлар харидини марказлаштириш орқали харажатларни назорат қилиш.</b></p></div>
+<div class="card rv"><span class="num">5</span><p><b>Таъмирлаш ва эксплуатация ишларида ортиқча воситачилик харажатларини қисқартириш.</b></p></div>
+<div class="card rv"><span class="num">6</span><p><b>Меҳнат унумдорлигини ошириш ва штат бирликларидан оқилона фойдаланиш.</b></p></div>
+<div class="card rv"><span class="num">7</span><p><b>Ташқи буюртмачилар билан шартномалар тузиш орқали қўшимча даромад манбаларини яратиш.</b></p></div>
+<div class="card rv"><span class="num">8</span><p><b>Рақамли назорат орқали иш вақти ва молиявий ресурслар сарфини оптималлаштириш.</b></p></div>
+<div class="card rv"><span class="num">9</span><p><b>Маблағлардан самарали ҳамда оқилона фойдаланиш;</b></p></div>
+</div>
+<h3>Асосий самарадорлик кўрсаткичлари (KPI):</h3>
+<div class="grid">
+<div class="card gold rv"><p><b>Хизматларнинг таннархини пасайтириш.</b></p></div>
+<div class="card gold rv"><p><b>Ташқи ташкилотларга тўланадиган маблағларни қисқартириш.</b></p></div>
+<div class="card gold rv"><p><b>Буюртмаларни бажариш муддатини қисқартириш.</b></p></div>
+<div class="card gold rv"><p><b>Меҳнат унумдорлигини ошириш.</b></p></div>
+<div class="card gold rv"><p><b>Янги шартномалар ва қўшимча тушумлар ҳажмини ошириш.</b></p></div>
+</div>
+<div class="note rv"><b>Натижа: харажатлари мақбуллаштирилган, даромад манбалари кенгайган ва ўзини ўзи молиялаштириш салоҳиятига эга компанияни шакллантириш.</b></div>
+</section>
+
+<section id="bosqich">
+<div class="sec-h rv"><span class="tag" style="margin-top:0">13-СЛАЙД</span><h2><span>АМАЛГА ОШИРИШ БОСҚИЧЛАРИ ВА РАҲБАР (РАИС)ДАН СЎРАЛАЁТГАН ҚАРОР</span></h2></div>
+<h3>Лойиҳани амалга ошириш босқичлари:</h3>
+<div class="tabs" data-t="st">
+<button class="on" data-p="s1">1-босқич</button><button data-p="s2">2-босқич</button><button data-p="s3">3-босқич</button><button data-p="s4">4-босқич</button>
+</div>
+<div class="pane on card" id="s1"><h3>1. 1-босқич — Ташкилий ишлар</h3><ul class="l"><li><b>Корхона номини ўзгартириш.</b></li><li><b>Янги ташкилий тузилмани тасдиқлаш.</b></li><li><b>Фаолият йўналишлари ва хизматлар каталогини белгилаш.</b></li></ul></div>
+<div class="pane card" id="s2"><h3>2. 2-босқич — Иқтисодий ва техник таҳлил</h3><ul class="l"><li><b>Мавжуд активлар ва кадрлар салоҳиятини хатловдан ўтказиш.</b></li><li><b>Штатлар ва харажатларни таҳлил қилиш.</b></li><li><b>Иқтисодий самарадорлик ҳисоб-китобларини ишлаб чиқиш.</b></li></ul></div>
+<div class="pane card" id="s3"><h3>3. 3-босқич — Дастлабки пилот лойиҳани амалга ошириш</h3><ul class="l"><li><b>Тошкент вилоятида пилот объектларни белгилаш.</b></li><li><b>Мобил техник гуруҳларни ташкил этиш.</b></li><li><b>Ягона диспетчерлик тизимини жорий қилиш.</b></li></ul></div>
+<div class="pane card" id="s4"><h3>4. 4-босқич — Кенгайтириш</h3><ul class="l"><li><b>Пилот натижаларини баҳолаш.</b></li><li><b>Самарали хизмат турларини кенгайтириш.</b></li><li><b>Ташқи буюртмачилар билан ишлашни йўлга қўйиш.</b></li></ul></div>
+<div class="card gold rv" style="margin-top:26px"><h3>РАҲБАР (РАИС)ДАН СЎРАЛАЁТГАН ҚАРОР:</h3>
+<ol class="dec" style="padding:0">
+<li><b>“НЕФТГАЗ БИНО ИНШООТ” МЧЖни “НЕФТГАЗ КОМПЛЕКС ХИЗМАТ” МЧЖга трансформация қилиш концепциясини маъқуллаш.</b></li>
+<li><b>Белгиланган тартибда янги ташкилий тузилма ва фаолият йўналишларини ишлаб чиқиш.</b></li>
+<li><b>Иқтисодий самарадорлик бўйича асослантирилган ҳисоб-китобларни тайёрлаш.</b></li>
+<li><b>Тошкент вилоятида пилот лойиҳани амалга оширишга рухсат бериш.</b></li>
+<li><b>Масъул раҳбарлар ва амалга ошириш муддатларини белгилаш.</b></li>
+</ol></div>
+
+<span class="tag">14-СЛАЙД. ЯКУНИЙ ХУЛОСА</span>
+<div class="card gold fin rv">
+<q>“Мавжуд корхонани сақлаган ҳолда — янги имкониятларга эга компанияни шакллантириш”</q>
+<h3 style="font-size:24px">Янги ном. Янги ёндашув. Янги натижа.</h3>
+<p><b>“НЕФТГАЗ КОМПЛЕКС ХИЗМАТ” МЧЖ — комплекс хизмат кўрсатиш, самарадорлик ва янги даромад манбалари сари.</b></p>
+<p><b>Шунингдек жамиятни ички корпоратив хизмат кўрсатувчи тузилмадан республика миқёсида рақобатбардош, кўп тармоқли ва мустақил даромад яратувчи сервис компаниясига айлантириш</b></p>
+</div>
+</section>
+<footer>“НЕФТГАЗ КОМПЛЕКС ХИЗМАТ” МЧЖ</footer>
+
+<script>
+(function(){
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.1});
+document.querySelectorAll(".rv").forEach(function(el,i){el.style.transitionDelay=(i%4)*70+"ms";io.observe(el)});
+setTimeout(function(){document.querySelectorAll(".rv").forEach(function(e){e.classList.add("in")})},4000);
+document.querySelectorAll(".card").forEach(function(c){c.addEventListener("mousemove",function(e){var r=c.getBoundingClientRect();c.style.setProperty("--x",(e.clientX-r.left)+"px");c.style.setProperty("--y",(e.clientY-r.top)+"px")})});
+document.querySelectorAll(".tabs").forEach(function(t){var bs=t.querySelectorAll("button");bs.forEach(function(b){b.addEventListener("click",function(){
+bs.forEach(function(x){x.classList.remove("on");document.getElementById(x.dataset.p).classList.remove("on")});
+b.classList.add("on");document.getElementById(b.dataset.p).classList.add("on")})})});
+var nl=document.getElementById("nl");
+document.getElementById("bg").onclick=function(){nl.classList.toggle("open")};
+var links=nl.querySelectorAll("a");
+links.forEach(function(a){a.addEventListener("click",function(){nl.classList.remove("open")})});
+var secs=[].slice.call(document.querySelectorAll("section"));
+function spy(){var y=window.scrollY+140,cur=secs[0];secs.forEach(function(s){if(s.offsetTop<=y)cur=s});
+links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+cur.id)})}
+window.addEventListener("scroll",spy,{passive:true});spy();
+
+var ICS={maqsad:'📉⭐⚙️🌍',muammo:'🔧👷⏱️🧠💻🏷️🏗️📋📦📡🤝🏢',xizmat:'🏢💡❄️🧱🔌🧹🌳🚚☕🛠️🌐',tuzilma:'🏅🔄🛠️🧩➕📊',mexanizm:'⚡🎯💰♻️🔓🔢🏭⚠️👤📅🧰📝⭐',pilot:'📍📐📈💵🚐📦🖥️📊✂️🗺️🚀💲🧑‍🔧🏬✂️📈🤝🔍♻️📉💸⏳📈💼'};
+var HI={o1:'⚙️',o2:'🧹',o3:'💼',m1:'📜',m2:'🚀',k1:'🏢',k2:'💰',k3:'🎯',s1:'🧭',s2:'📊',s3:'🛰️',s4:'🌐'};
+function mk(e,n){var d=document.createElement("div");d.className="ic c"+(n%6);d.innerHTML="<i>"+e+"</i>";return d}
+var seg=function(t){return Array.from?Array.from(t):t.split("")};
+Object.keys(ICS).forEach(function(id){var a=seg(ICS[id]),cs=document.querySelectorAll("#"+id+" .grid>.card");
+if(id==="pilot"){a=["📍","📐","📈","💵","🚐","📦","🖥️","📊","✂️","🗺️","🚀","💲","🛠️","🏬","✂️","📈","🤝","🔍","♻️","📉","💸","⏳","📈","💼"]}
+if(id==="mexanizm"){a=["⚡","🎯","💰","♻️","🔓","🔢","🏭","⚠️","👤","📅","🧰","📝","⭐"]}
+if(id==="muammo"){a=["🔧","👷","⏱️","🧠","💻","🏷️","🏗️","📋","📦","📡","🤝","🏢"]}
+if(id==="maqsad"){a=["📉","⭐","⚙️","🌍"]}
+if(id==="xizmat"){a=["🏢","💡","❄️","🧱","🔌","🧹","🌳","🚚","☕","🛠️","🌐"]}
+if(id==="tuzilma"){a=["🏅","🔄","🛠️","🧩","➕","📊"]}
+cs.forEach(function(c,i){c.insertBefore(mk(a[i%a.length],i),c.firstChild)})});
+Object.keys(HI).forEach(function(k,i){var h=document.querySelector("#"+k+" h3");if(h)h.insertBefore(mk(HI[k],i),h.firstChild)});
+var dh=document.querySelector("#bosqich .dec").parentNode.querySelector("h3");dh.insertBefore(mk("✅",2),dh.firstChild);
+var fh=document.querySelector(".fin h3");fh.insertBefore(mk("🏆",3),fh.firstChild);
+document.querySelectorAll(".card").forEach(function(c){c.addEventListener("mousemove",function(e){var r=c.getBoundingClientRect();c.style.setProperty("--ry",(((e.clientX-r.left)/r.width-.5)*10)+"deg");c.style.setProperty("--rx",(-((e.clientY-r.top)/r.height-.5)*10)+"deg")});c.addEventListener("mouseleave",function(){c.style.setProperty("--rx","0deg");c.style.setProperty("--ry","0deg")})});
+
+var SV='<svg viewBox="0 0 560 400" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a84ff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient><linearGradient id="gO" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd000"/><stop offset="1" stop-color="#ff4d6d"/></linearGradient><linearGradient id="gG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e0b0"/><stop offset="1" stop-color="#0a84ff"/></linearGradient><radialGradient id="gF" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#fff7b0"/><stop offset=".4" stop-color="#ffb300"/><stop offset="1" stop-color="#ff2d6f"/></radialGradient><filter id="gl"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>'
++'<circle class="sun" cx="300" cy="150" r="130" fill="url(#gO)" opacity=".2"/>'
++'<rect x="0" y="340" width="560" height="60" rx="14" fill="url(#gS)"/><rect x="0" y="352" width="560" height="14" rx="7" fill="#d6e4ff"/><line class="fl" x1="0" y1="359" x2="560" y2="359" stroke="url(#gO)" stroke-width="6"/>'
++'<path d="M70 340 L110 90 L150 340" fill="none" stroke="url(#gS)" stroke-width="7" stroke-linejoin="round"/><path d="M80 280H140M87 230H133M94 180H126M100 140H120M80 280L140 230M140 280L80 230M87 230L133 180M133 230L87 180" stroke="#0a84ff" stroke-width="4" fill="none"/>'
++'<rect x="98" y="70" width="24" height="18" rx="4" fill="url(#gO)"/><g class="spin" style="transform-origin:110px 84px"><circle cx="110" cy="84" r="11" fill="#fff" stroke="#ff7a00" stroke-width="4"/><path d="M110 74V94M100 84H120" stroke="#ff7a00" stroke-width="3"/></g><rect class="blk" x="103" y="130" width="14" height="20" rx="3" fill="#ff4d6d"/>'
++'<g class="spin" style="transform-origin:200px 292px"><circle cx="200" cy="292" r="22" fill="none" stroke="url(#gO)" stroke-width="10" stroke-dasharray="7.2 7.2"/><circle cx="200" cy="292" r="13" fill="#fff" stroke="#0a84ff" stroke-width="4"/></g>'
++'<path d="M290 340L330 200L370 340" fill="none" stroke="url(#gS)" stroke-width="9" stroke-linejoin="round"/><rect x="270" y="332" width="120" height="12" rx="6" fill="url(#gO)"/><rect class="rod" x="252" y="232" width="4" height="108" fill="#5a6a8a"/>'
++'<g class="beam"><rect x="250" y="190" width="170" height="16" rx="8" fill="url(#gO)"/><path d="M250 190Q230 200 250 236L264 222Q252 204 264 190Z" fill="url(#gO)"/><rect x="404" y="196" width="28" height="42" rx="7" fill="#7c3aed"/></g><circle cx="330" cy="198" r="10" fill="#fff" stroke="#ff7a00" stroke-width="4"/>'
++'<path class="drip" d="M254 306q-7 11 0 15q7-4 0-15z" fill="#ffb300"/>'
++'<rect x="474" y="150" width="12" height="190" rx="5" fill="url(#gG)"/><rect x="466" y="144" width="28" height="10" rx="4" fill="#0a84ff"/><g class="flame" filter="url(#gl)"><path d="M480 142C456 112 470 90 480 56C490 90 506 112 480 142Z" fill="url(#gF)"/><path d="M480 140C470 124 476 112 480 98C486 112 490 124 480 140Z" fill="#fff7b0"/></g></svg>';
+document.querySelector(".hero").insertAdjacentHTML("beforeend",'<div class="scene">'+SV+'</div>');
+secs.slice(1).forEach(function(sc){var d=document.createElement("div");d.className="pipe";sc.parentNode.insertBefore(d,sc)});
+var gg=document.getElementById("gauge");
+function gz(){var m=document.documentElement.scrollHeight-innerHeight;gg.style.transform="scaleX("+(m>0?scrollY/m:0)+")"}
+addEventListener("scroll",gz,{passive:true});gz();
+var cv=document.getElementById("cv"),cx=cv.getContext("2d"),W,H,P=[],CL=["#ff7a00","#ffb300","#00c2ff","#00d9a5","#ff4d6d","#7c3aed"];
+function np(i){return{x:Math.random()*W,y:i?Math.random()*H:H+20,r:3+Math.random()*10,v:.2+Math.random()*.6,s:Math.random()*6,c:CL[Math.random()*CL.length|0],b:Math.random()<.5}}
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;var n=Math.min(70,Math.floor(W/22));while(P.length<n)P.push(np(true));P.length=n}
+rs();addEventListener("resize",rs);
+function dr(){cx.clearRect(0,0,W,H);P.forEach(function(p,i){p.y-=p.v;p.s+=.012;p.x+=Math.sin(p.s)*.4;if(p.y<-20)P[i]=np(false);
+var g=cx.createRadialGradient(p.x-p.r*.3,p.y-p.r*.3,p.r*.1,p.x,p.y,p.r);g.addColorStop(0,"#fff");g.addColorStop(1,p.c);
+cx.globalAlpha=.45;cx.fillStyle=g;cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill();
+if(p.b){cx.globalAlpha=.7;cx.strokeStyle=p.c;cx.lineWidth=1.5;cx.stroke()}});requestAnimationFrame(dr)}
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)dr();
+})();
+</script>
+</body>
+</html>
